@@ -3,7 +3,7 @@
   "version": "2.0.34",
   "branch": "version-16",
   "tag": "v2.0.34",
-  "code_commit": "de28a654022dbd790e1ab18acf2e09f9b423286e",
+  "code_commit": "446ec55746d032a10502d10f8dbc86ac2a7e8ddc",
   "frappe": ">=16.53.0,<17.0.0",
   "factory_management": ">=0.1.29,<0.2.0",
   "metadata_sha256": "60075b94ea92f056160fb90f7834b98a374ca406d20f48b5bccb2b6092abd3f6",
