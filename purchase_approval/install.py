@@ -11,6 +11,12 @@ METADATA = ROOT / "metadata" / "purchase_approval.json"
 MESSAGES = ROOT / "install-messages.json"
 EXTERNAL_DOCTYPES = ("Company", "Department", "Product", "User", "Role")
 PURCHASE_APPROVAL_MODULES = ("Purchase Approval", "Purchase Approval (Custom)")
+COMPANY_LINK_FILTERS = '[["Company", "contract_management_only", "=", 0]]'
+COMPANY_OPTIONS_SOURCE = "all_companies = frappe.get_all('Company', filters={'active': 1},"
+COMPANY_OPTIONS_FILTERED = (
+    "all_companies = frappe.get_all('Company', "
+    "filters={'active': 1, 'contract_management_only': 0},"
+)
 
 
 def message(key, **values):
@@ -24,6 +30,14 @@ def metadata():
     payload = json.loads(METADATA.read_text(encoding="utf-8"))
     if payload.get("schema_version") != 1:
         frappe.throw(message("metadata_version"))
+    for values in payload["doctypes"]:
+        for field in values.get("fields", []):
+            if field.get("fieldtype") == "Link" and field.get("options") == "Company":
+                field["link_filters"] = COMPANY_LINK_FILTERS
+    for values in payload["server_scripts"]:
+        values["script"] = values["script"].replace(
+            COMPANY_OPTIONS_SOURCE, COMPANY_OPTIONS_FILTERED
+        )
     return payload
 
 

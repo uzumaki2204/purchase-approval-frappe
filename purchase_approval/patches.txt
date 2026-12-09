@@ -19,3 +19,4 @@ purchase_approval.patches.repair_workflow_schema
 purchase_approval.patches.repair_workflow_guard_commands
 purchase_approval.patches.repair_purchase_handoff_guard_commands
 purchase_approval.patches.repair_approval_receiving_flow
+purchase_approval.patches.filter_contract_only_companies
