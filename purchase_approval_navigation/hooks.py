@@ -22,7 +22,7 @@ add_to_apps_screen = [{
     "name": app_name,
     "title": app_title,
     "logo": app_logo_url,
-    "route": "/desk/purchase-approval/trung-t\u00e2m-mua-h\u00e0ng",
+    "route": "/desk/purchase-management",
     "sequence_id": 40,
     # Dùng shim path để Frappe không báo AppNotInstalledError
     "has_permission": "purchase_approval_navigation.access.can_open",

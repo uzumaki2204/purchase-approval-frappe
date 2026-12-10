@@ -14,7 +14,7 @@ add_to_apps_screen = [{
     'name': app_name,
     'title': app_title,
     'logo': app_logo_url,
-    'route': '/desk/purchase-approval/trung-tâm-mua-hàng',
+    'route': '/desk/purchase-management',
     'sequence_id': 40,
     'has_permission': 'purchase_approval.access.can_open',
 }]
