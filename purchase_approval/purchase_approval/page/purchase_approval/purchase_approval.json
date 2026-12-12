@@ -4,7 +4,7 @@
   "system_page": 0,
   "page_name": "purchase-approval",
   "title": "Phê duyệt đề nghị mua hàng",
-  "icon": null,
+  "icon": "shopping-bag",
   "module": "Purchase Approval",
   "restrict_to_domain": null,
   "standard": "Yes",

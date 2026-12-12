@@ -1,4 +1,4 @@
-"""Apply title_field and list view defaults to existing Purchase Approval DocTypes."""
+"""Apply title_field, list view defaults, and sidebar page icons to Purchase Approval."""
 
 import frappe
 
@@ -13,6 +13,7 @@ TITLE_FIELDS = {
     "PA Translation": "message_key",
 }
 SUPPLIER_LIST_FIELDS = {"supplier_code", "supplier_name", "is_active"}
+PAGE_ICONS = {"purchase-approval": "shopping-bag"}
 
 
 def execute():
@@ -36,6 +37,19 @@ def execute():
         if changed:
             supplier.save(ignore_permissions=True)
             changed_any = True
+
+    for target_dt in ("Workspace Sidebar Item", "Sidebar Item"):
+        if not frappe.db.exists("DocType", target_dt):
+            continue
+        for page_name, icon in PAGE_ICONS.items():
+            for row in frappe.get_all(
+                target_dt,
+                filters={"link_type": "Page", "link_to": page_name},
+                fields=["name", "icon"],
+            ):
+                if row.icon != icon:
+                    frappe.db.set_value(target_dt, row.name, "icon", icon, update_modified=False)
+                    changed_any = True
 
     if changed_any:
         frappe.clear_cache()

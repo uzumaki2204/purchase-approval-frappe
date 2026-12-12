@@ -14,31 +14,121 @@
   "sequence_id": 40,
   "content": "[{\"id\":\"paFlow\",\"type\":\"card\",\"data\":{\"card_name\":\"Đề nghị & Phê duyệt\",\"col\":6}},{\"id\":\"paConfig\",\"type\":\"card\",\"data\":{\"card_name\":\"Danh mục & Cấu hình\",\"col\":6}}]",
   "links": [
-    {"type": "Card Break", "label": "Đề nghị & Phê duyệt", "link_count": 5},
-    {"type": "Link", "label": "Phê duyệt đề nghị mua hàng", "link_type": "Page", "link_to": "purchase-approval"},
-    {"type": "Link", "label": "PA Purchase Request", "link_type": "DocType", "link_to": "PA Purchase Request"},
-    {"type": "Link", "label": "PA Approval Instance", "link_type": "DocType", "link_to": "PA Approval Instance"},
-    {"type": "Link", "label": "PA Approval History", "link_type": "DocType", "link_to": "PA Approval History"},
-    {"type": "Link", "label": "PA Notification Outbox", "link_type": "DocType", "link_to": "PA Notification Outbox"},
-    {"type": "Card Break", "label": "Danh mục & Cấu hình", "link_count": 8},
-    {"type": "Link", "label": "PA Approval Workflow", "link_type": "DocType", "link_to": "PA Approval Workflow"},
-    {"type": "Link", "label": "PA Workflow Role", "link_type": "DocType", "link_to": "PA Workflow Role"},
-    {"type": "Link", "label": "PA Unit", "link_type": "DocType", "link_to": "PA Unit"},
-    {"type": "Link", "label": "PA Supplier", "link_type": "DocType", "link_to": "PA Supplier"},
-    {"type": "Link", "label": "PA Translation", "link_type": "DocType", "link_to": "PA Translation"},
-    {"type": "Link", "label": "PA Settings", "link_type": "DocType", "link_to": "PA Settings"},
-    {"type": "Link", "label": "PA Outlook Approval Token", "link_type": "DocType", "link_to": "PA Outlook Approval Token"},
-    {"type": "Link", "label": "PA Gmail Approval Token", "link_type": "DocType", "link_to": "PA Gmail Approval Token"}
+    {
+      "type": "Card Break",
+      "label": "Đề nghị & Phê duyệt",
+      "link_count": 5
+    },
+    {
+      "type": "Link",
+      "label": "Phê duyệt đề nghị mua hàng",
+      "link_type": "Page",
+      "link_to": "purchase-approval",
+      "icon": "shopping-bag"
+    },
+    {
+      "type": "Link",
+      "label": "PA Purchase Request",
+      "link_type": "DocType",
+      "link_to": "PA Purchase Request"
+    },
+    {
+      "type": "Link",
+      "label": "PA Approval Instance",
+      "link_type": "DocType",
+      "link_to": "PA Approval Instance"
+    },
+    {
+      "type": "Link",
+      "label": "PA Approval History",
+      "link_type": "DocType",
+      "link_to": "PA Approval History"
+    },
+    {
+      "type": "Link",
+      "label": "PA Notification Outbox",
+      "link_type": "DocType",
+      "link_to": "PA Notification Outbox"
+    },
+    {
+      "type": "Card Break",
+      "label": "Danh mục & Cấu hình",
+      "link_count": 8
+    },
+    {
+      "type": "Link",
+      "label": "PA Approval Workflow",
+      "link_type": "DocType",
+      "link_to": "PA Approval Workflow"
+    },
+    {
+      "type": "Link",
+      "label": "PA Workflow Role",
+      "link_type": "DocType",
+      "link_to": "PA Workflow Role"
+    },
+    {
+      "type": "Link",
+      "label": "PA Unit",
+      "link_type": "DocType",
+      "link_to": "PA Unit"
+    },
+    {
+      "type": "Link",
+      "label": "PA Supplier",
+      "link_type": "DocType",
+      "link_to": "PA Supplier"
+    },
+    {
+      "type": "Link",
+      "label": "PA Translation",
+      "link_type": "DocType",
+      "link_to": "PA Translation"
+    },
+    {
+      "type": "Link",
+      "label": "PA Settings",
+      "link_type": "DocType",
+      "link_to": "PA Settings"
+    },
+    {
+      "type": "Link",
+      "label": "PA Outlook Approval Token",
+      "link_type": "DocType",
+      "link_to": "PA Outlook Approval Token"
+    },
+    {
+      "type": "Link",
+      "label": "PA Gmail Approval Token",
+      "link_type": "DocType",
+      "link_to": "PA Gmail Approval Token"
+    }
   ],
   "shortcuts": [],
   "roles": [
-    {"role": "PA Requester"},
-    {"role": "PA Manager"},
-    {"role": "PA Purchasing"},
-    {"role": "PA Approver"},
-    {"role": "PA Receiver"},
-    {"role": "PA Company Admin"},
-    {"role": "PA Super Admin"},
-    {"role": "System Manager"}
+    {
+      "role": "PA Requester"
+    },
+    {
+      "role": "PA Manager"
+    },
+    {
+      "role": "PA Purchasing"
+    },
+    {
+      "role": "PA Approver"
+    },
+    {
+      "role": "PA Receiver"
+    },
+    {
+      "role": "PA Company Admin"
+    },
+    {
+      "role": "PA Super Admin"
+    },
+    {
+      "role": "System Manager"
+    }
   ]
 }
