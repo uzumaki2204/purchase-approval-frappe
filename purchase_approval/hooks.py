@@ -19,7 +19,10 @@ add_to_apps_screen = [{
     'has_permission': 'purchase_approval.access.can_open',
 }]
 
-app_include_js = ['/assets/purchase_approval/js/desk-navigation.js']
+app_include_js = [
+    '/assets/purchase_approval/js/desk-navigation.js',
+    '/assets/purchase_approval/js/pa_list_defaults.js',
+]
 app_include_css = ['/assets/purchase_approval/css/desk-navigation.css']
 
 before_install = 'purchase_approval.install.before_install'

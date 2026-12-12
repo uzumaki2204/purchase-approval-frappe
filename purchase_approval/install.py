@@ -158,6 +158,8 @@ def after_install():
 
 def after_migrate():
     ensure_metadata()
+    from purchase_approval.patches.hide_id_columns import execute as ensure_list_view_titles
     from purchase_approval.workflow_roles import backfill
 
+    ensure_list_view_titles()
     backfill()

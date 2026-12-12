@@ -28,7 +28,10 @@ add_to_apps_screen = [{
     "has_permission": "purchase_approval_navigation.access.can_open",
 }]
 
-app_include_js = ["/assets/purchase_approval/js/desk-navigation.js"]
+app_include_js = [
+    "/assets/purchase_approval/js/desk-navigation.js",
+    "/assets/purchase_approval/js/pa_list_defaults.js",
+]
 app_include_css = ["/assets/purchase_approval/css/desk-navigation.css"]
 
 # Hook paths trỏ vào shim install.py (đã có _ensure_module_def + forward)
